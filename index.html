@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101a33" />
+  <title>Atmos — Weather at a glance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Atmos home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>atmos<span class="brand-dot">.</span></span>
+      </a>
+      <span class="topbar-note"><span class="live-dot"></span> LIVE WEATHER</span>
+    </nav>
+
+    <section class="hero">
+      <div class="eyebrow">YOUR DAILY WEATHER COMPANION</div>
+      <h1>Feel the <span>forecast.</span></h1>
+      <p class="hero-copy">A clearer view of the weather, wherever your day takes you.</p>
+
+      <div class="weather-card">
+        <div class="search-label">CHECK A LOCATION</div>
+        <form class="search-form" id="weatherForm">
+          <label class="sr-only" for="location">Enter city or location</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input type="text" id="location" placeholder="Enter city, e.g. Agra" autocomplete="off" />
+          <button type="submit" id="getWeather">
+            <span>Get weather</span><span aria-hidden="true">↗</span>
+          </button>
+        </form>
+
+        <div id="weatherInfo" class="weather-info" aria-live="polite" aria-atomic="true">
+          <div class="empty-state">
+            <div class="empty-icon" aria-hidden="true">☁</div>
+            <div>
+              <strong>Your weather, made simple.</strong>
+              <p>Search for a city to see its current conditions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-footnote"><span>✧</span> Powered by real-time weather data</div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 ATMOS WEATHER</span>
+      <span>Made for brighter days <span class="footer-sun">☼</span></span>
+    </footer>
+  </main>
+  <script src="./first.js"></script>
+</body>
+</html>
